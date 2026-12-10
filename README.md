@@ -20,6 +20,23 @@ The project includes five interactive dashboards:
 4. **Geographical Analytics** – State-wise and district-wise payment patterns.
 5. **Top Performance Analytics** – Analysis of top-performing regions and user metrics.
 
+## Dashboard Previews
+
+### 1. Executive Overview
+![Executive Overview](Executive-Overview.png)
+
+### 2. Transaction Analytics
+![Transaction Analytics](transaction-analytics.png)
+
+### 3. User Analytics
+![User Analytics](user-analytics.png)
+
+### 4. Geographical Analytics
+![Geographical Analytics](geographical-analytics.png)
+
+### 5. Top Performance Analytics
+![Top Performance Analytics](top-performance-analytics.png)
+
 ## Tools & Technologies
 - Tableau Public
 - Data Analysis
